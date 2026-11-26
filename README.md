@@ -1,2 +1,2 @@
 # Alpha-DOS
-Ein kleines DOS Betriebssystem, erstellt von Claude AI.
+Ein kleines DOS Betriebssystem, erstellt mit Claude AI.
